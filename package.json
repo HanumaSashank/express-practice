@@ -1,0 +1,32 @@
+{
+  "name": "express-practice",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Express Practice Project",
+  "homepage": "https://github.com/HanumaSashank/express-practice#readme",
+  "bugs": {
+    "url": "https://github.com/HanumaSashank/express-practice/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HanumaSashank/express-practice.git"
+  },
+  "license": "ISC",
+  "author": "Shashank",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon --experimental-json-modules --exec babel-node index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mysql2": "^3.14.4",
+    "nodemon": "^3.1.10",
+    "sequelize": "^6.37.7"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.28.3",
+    "@babel/core": "^7.28.4",
+    "@babel/node": "^7.28.0",
+    "@babel/preset-env": "^7.28.3"
+  }
+}
